@@ -127,57 +127,58 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-10,xiaomi_direct,Xiaomi Global,0,19,0
 2026-11,Affinity_Vivo,Vivo 国际 | Vivo Global,4,1,0
 2026-11,Ajas_Khan,Influencer,0,1,0
-2026-11,Expired Attributions,Facebook,5,158,3
+2026-11,Expired Attributions,Facebook,5,166,3
 2026-11,Facebook,Facebook,0,1,0
-2026-11,Facebook,tuktuki,3,23,0
-2026-11,Google/5VV_7VV/1611,Google Ads,7,1,1
-2026-11,Google/FVV_3VV_Sub/2809,Google Ads,177,277,82
+2026-11,Facebook,tuktuki,4,26,0
+2026-11,Google/5VV_7VV/1611,Google Ads,12,2,2
+2026-11,Google/FVV_3VV_Sub/2809,Google Ads,179,288,84
 2026-11,IG_Show,Social Media,5,4,2
-2026-11,IG_Shows,Social Media,4,3,2
+2026-11,IG_Shows,Social Media,5,4,2
 2026-11,Instagram,Social Media,1,0,0
 2026-11,Install_Campaign_Experiment,Facebook,25,69,11
-2026-11,LS - Andriod App installation - India - In Market,Google Ads,2,47,0
+2026-11,LS - Andriod App installation - India - In Market,Google Ads,2,48,0
 2026-11,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,2,21,0
 2026-11,LS - Andriod App installation - India_In Market_23Feb26_LP,Google Ads,0,5,0
 2026-11,LS - Andriod Videoview - India - In Market_07April26_NP,Google Ads,2,10,1
 2026-11,LS - App installation - Broad - Andriod – First Open Event,Facebook,0,2,0
 2026-11,LS - App installation - Broad - Andriod – First Videoview Event_07April26,Facebook,0,2,0
 2026-11,LS_TukTuki_Android_UA_Campaign_Apr'26,MOLOCO,1,5,0
-2026-11,OppoAffinity,OPPO国际 | OPPO Global,2,10,0
+2026-11,OppoAffinity,OPPO国际 | OPPO Global,3,10,0
 2026-11,Oppo_Affinity,OPPO国际 | OPPO Global,0,11,0
 2026-11,RT_TT_FVV&3VV_Inactive,Facebook,2,3,1
 2026-11,RT_TT_Meta_5VV_NoPurchase,Facebook,1,4,0
 2026-11,Rohit_CPI,Influencer,0,1,0
 2026-11,SDKOPCOD,AI Markit,5,0,0
 2026-11,TT/AppConv/DT/2809,Google Ads,51,76,20
-2026-11,TT/Baapu/Int/30sec,ShareChat,3,17,2
-2026-11,TT/DT/Int/2min,ShareChat,16,41,7
-2026-11,TT/DT/Int/30sec,ShareChat,15,40,12
-2026-11,TT/DelvsMum/Int/2min,ShareChat,1,3,1
+2026-11,TT/Baapu/Int/30sec,ShareChat,3,21,2
+2026-11,TT/DT/Int/2min,ShareChat,16,42,7
+2026-11,TT/DT/Int/30sec,ShareChat,15,44,12
+2026-11,TT/DelvsMum/Int/2min,ShareChat,1,4,1
 2026-11,TT/DelvsMum/Int/30sec,ShareChat,0,5,0
 2026-11,TT/Deva/Int/30sec,ShareChat,6,32,2
 2026-11,TT/Google/App Install,Google Ads,0,1,0
-2026-11,TT/HBBM/Int/2min,ShareChat,9,19,4
-2026-11,TT/Hisaab_Barabar/Int/30sec,ShareChat,15,27,5
-2026-11,TT/Sharechat/DT/30sec/Broad,ShareChat,15,47,9
+2026-11,TT/HBBM/Int/2min,ShareChat,12,20,4
+2026-11,TT/Hisaab_Barabar/Int/30sec,ShareChat,16,29,6
+2026-11,TT/Sharechat/DT/30sec/Broad,ShareChat,18,51,11
 2026-11,TT/Sharechat/DoubleTrouble/30sec,ShareChat,3,6,2
-2026-11,TT_Meta_3VV_Sep,Facebook,317,566,184
-2026-11,TT_Meta_5VV_Oct,Facebook,22,27,14
-2026-11,TT_Meta_7VV_Nov,Facebook,7,6,3
+2026-11,TT_Meta_3VV_Sep,Facebook,330,594,191
+2026-11,TT_Meta_5VV_Oct,Facebook,23,29,15
+2026-11,TT_Meta_7VV_Nov,Facebook,8,7,4
 2026-11,TT_Meta_AppInstall,Facebook,2,4,2
-2026-11,TT_Meta_FVV_Sep,Facebook,430,616,251
-2026-11,TT_Meta_Purchase_Sep,Facebook,44,71,27
-2026-11,TT_Sharechat/Moj_20s_Sep,ShareChat,19,34,11
-2026-11,TT_Sharechat/Moj_30s_Sep,ShareChat,78,188,45
+2026-11,TT_Meta_FVV_Sep,Facebook,452,647,264
+2026-11,TT_Meta_Purchase_Sep,Facebook,46,73,27
+2026-11,TT_Sharechat/Moj_20s_Sep,ShareChat,20,36,12
+2026-11,TT_Sharechat/Moj_30s_Sep,ShareChat,81,197,47
 2026-11,TT_YouTube_FVV&3VV_2409,Google Ads,0,1,0
-2026-11,VP_2,Influencer,183,259,88
-2026-11,VP_3,Influencer,8,24,7
+2026-11,VP_2,Influencer,195,277,93
+2026-11,VP_3,Influencer,8,26,7
+2026-11,Xiaomi,Xiaomi Global,1,0,0
 2026-11,download tuk tuki,Google Organic Search,1,1,1
 2026-11,facebook,tuktuki,0,2,0
-2026-11,google,tuktuki,40,72,18
-2026-11,indian hindi short drama app,Google Organic Search,1,0,0
+2026-11,google,tuktuki,44,76,19
+2026-11,indian hindi short drama app,Google Organic Search,2,0,0
 2026-11,transsion_pai,Transsion Holdings,1,1,0
-2026-11,tuktuki,Google Organic Search,1,0,0
+2026-11,tuktuki,Google Organic Search,2,1,1
 2026-11,tuktuki app,Google Organic Search,0,1,0
-2026-11,unknown,Organic,80,90,18
+2026-11,unknown,Organic,85,96,19
 2026-11,xiaomi_direct,Xiaomi Global,0,4,0
