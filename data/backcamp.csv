@@ -159,7 +159,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-11,TT/Google/App Install,Google Ads,0,1,0
 2026-11,TT/HBBM/Int/2min,ShareChat,12,20,4
 2026-11,TT/Hisaab_Barabar/Int/30sec,ShareChat,16,29,6
-2026-11,TT/Sharechat/DT/30sec/Broad,ShareChat,18,51,11
+2026-11,TT/Sharechat/DT/30sec/Broad,ShareChat,19,51,11
 2026-11,TT/Sharechat/DoubleTrouble/30sec,ShareChat,3,6,2
 2026-11,TT_Meta_3VV_Sep,Facebook,330,593,191
 2026-11,TT_Meta_5VV_Oct,Facebook,23,29,15
@@ -168,9 +168,9 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-11,TT_Meta_FVV_Sep,Facebook,449,646,262
 2026-11,TT_Meta_Purchase_Sep,Facebook,46,72,27
 2026-11,TT_Sharechat/Moj_20s_Sep,ShareChat,20,36,12
-2026-11,TT_Sharechat/Moj_30s_Sep,ShareChat,81,196,47
+2026-11,TT_Sharechat/Moj_30s_Sep,ShareChat,82,197,48
 2026-11,TT_YouTube_FVV&3VV_2409,Google Ads,0,1,0
-2026-11,VP_2,Influencer,195,275,93
+2026-11,VP_2,Influencer,195,276,93
 2026-11,VP_3,Influencer,8,26,7
 2026-11,Xiaomi,Xiaomi Global,1,0,0
 2026-11,download tuk tuki,Google Organic Search,1,1,1
@@ -182,33 +182,39 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-11,tuktuki app,Google Organic Search,0,1,0
 2026-11,unknown,Organic,85,98,19
 2026-11,xiaomi_direct,Xiaomi Global,0,4,0
-2026-12,Affinity_Vivo,Vivo 国际 | Vivo Global,1,2,1
-2026-12,Expired Attributions,Facebook,0,5,0
-2026-12,Facebook,tuktuki,0,1,0
-2026-12,Google/5VV_7VV/1611,Google Ads,1,0,0
-2026-12,Google/FVV_3VV_Sub/2809,Google Ads,7,15,3
-2026-12,Install_Campaign_Experiment,Facebook,0,2,0
-2026-12,LS - Andriod App installation - India - In Market,Google Ads,0,2,0
-2026-12,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,0,1,0
+2026-12,Affinity_Vivo,Vivo 国际 | Vivo Global,1,3,1
+2026-12,Expired Attributions,Facebook,0,9,0
+2026-12,Facebook,tuktuki,0,2,0
+2026-12,Google/5VV_7VV/1611,Google Ads,3,1,0
+2026-12,Google/FVV_3VV_Sub/2809,Google Ads,16,27,6
+2026-12,Install_Campaign_Experiment,Facebook,2,9,0
+2026-12,LS - Andriod App installation - India - In Market,Google Ads,0,5,0
+2026-12,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,0,3,0
+2026-12,LitmusMedia_VIVO,Affiliate,0,1,0
 2026-12,OppoAffinity,OPPO国际 | OPPO Global,0,1,0
-2026-12,Oppo_Affinity,OPPO国际 | OPPO Global,1,1,1
-2026-12,TT/Baapu/Int/30sec,ShareChat,0,1,0
-2026-12,TT/DT/Int/2min,ShareChat,1,4,1
-2026-12,TT/DT/Int/30sec,ShareChat,0,2,0
+2026-12,Oppo_Affinity,OPPO国际 | OPPO Global,1,2,1
+2026-12,SDKOPCOD,AI Markit,2,1,1
+2026-12,TT/Baapu/Int/30sec,ShareChat,0,4,0
+2026-12,TT/DT/Int/2min,ShareChat,4,5,2
+2026-12,TT/DT/Int/30sec,ShareChat,2,5,1
 2026-12,TT/DelvsMum/Int/30sec,ShareChat,0,1,0
-2026-12,TT/Deva/Int/30sec,ShareChat,0,3,0
-2026-12,TT/HBBM/Int/2min,ShareChat,0,1,0
-2026-12,TT/Hisaab_Barabar/Int/30sec,ShareChat,1,2,1
-2026-12,TT/Sharechat/DT/30sec/Broad,ShareChat,1,1,1
-2026-12,TT_Meta_3VV_Sep,Facebook,13,24,10
-2026-12,TT_Meta_5VV_Oct,Facebook,1,3,1
-2026-12,TT_Meta_7VV_Nov,Facebook,1,2,0
-2026-12,TT_Meta_FVV_Sep,Facebook,16,32,12
-2026-12,TT_Meta_Purchase_Sep,Facebook,4,3,2
-2026-12,TT_Sharechat/Moj_20s_Sep,ShareChat,0,3,0
-2026-12,TT_Sharechat/Moj_30s_Sep,ShareChat,5,9,3
-2026-12,VP_2,Influencer,10,16,8
-2026-12,VP_3,Influencer,0,1,0
-2026-12,google,tuktuki,0,3,0
+2026-12,TT/Deva/Int/30sec,ShareChat,1,5,0
+2026-12,TT/HBBM/Int/2min,ShareChat,2,2,1
+2026-12,TT/Hisaab_Barabar/Int/30sec,ShareChat,2,4,2
+2026-12,TT/Sharechat/DT/30sec/Broad,ShareChat,1,2,1
+2026-12,TT_Meta_3VV_Sep,Facebook,27,52,18
+2026-12,TT_Meta_5VV_Oct,Facebook,6,5,3
+2026-12,TT_Meta_7VV_Nov,Facebook,2,2,0
+2026-12,TT_Meta_FVV_Sep,Facebook,52,67,32
+2026-12,TT_Meta_Purchase_Sep,Facebook,5,5,3
+2026-12,TT_Sharechat/Moj_20s_Sep,ShareChat,1,7,0
+2026-12,TT_Sharechat/Moj_30s_Sep,ShareChat,8,18,5
+2026-12,VP_2,Influencer,14,29,12
+2026-12,VP_3,Influencer,1,3,1
+2026-12,Xiaomi,Xiaomi Global,2,0,0
+2026-12,download tuk tuki,Google Organic Search,1,0,0
+2026-12,facebook,tuktuki,0,1,0
+2026-12,google,tuktuki,0,6,0
+2026-12,indian drama app,Google Organic Search,1,0,0
 2026-12,transsion_pai,Transsion Holdings,1,1,1
-2026-12,unknown,Organic,3,5,0
+2026-12,unknown,Organic,7,6,0
