@@ -170,7 +170,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-11,TT_Sharechat/Moj_20s_Sep,ShareChat,20,36,12
 2026-11,TT_Sharechat/Moj_30s_Sep,ShareChat,82,197,48
 2026-11,TT_YouTube_FVV&3VV_2409,Google Ads,0,1,0
-2026-11,VP_2,Influencer,195,276,93
+2026-11,VP_2,Influencer,195,277,93
 2026-11,VP_3,Influencer,8,26,7
 2026-11,Xiaomi,Xiaomi Global,1,0,0
 2026-11,download tuk tuki,Google Organic Search,1,1,1
@@ -183,38 +183,41 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-11,unknown,Organic,85,98,19
 2026-11,xiaomi_direct,Xiaomi Global,0,4,0
 2026-12,Affinity_Vivo,Vivo 国际 | Vivo Global,1,3,1
-2026-12,Expired Attributions,Facebook,0,9,0
-2026-12,Facebook,tuktuki,0,2,0
-2026-12,Google/5VV_7VV/1611,Google Ads,3,1,0
-2026-12,Google/FVV_3VV_Sub/2809,Google Ads,16,27,6
-2026-12,Install_Campaign_Experiment,Facebook,2,9,0
-2026-12,LS - Andriod App installation - India - In Market,Google Ads,0,5,0
-2026-12,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,0,3,0
+2026-12,Expired Attributions,Facebook,1,15,0
+2026-12,Facebook,tuktuki,0,4,0
+2026-12,Google/5VV_7VV/1611,Google Ads,7,3,1
+2026-12,Google/FVV_3VV_Sub/2809,Google Ads,22,45,8
+2026-12,IG_Shows,Social Media,0,2,0
+2026-12,Install_Campaign_Experiment,Facebook,2,10,0
+2026-12,LS - Andriod App installation - India - In Market,Google Ads,1,7,1
+2026-12,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,0,5,0
 2026-12,LitmusMedia_VIVO,Affiliate,0,1,0
-2026-12,OppoAffinity,OPPO国际 | OPPO Global,0,1,0
-2026-12,Oppo_Affinity,OPPO国际 | OPPO Global,1,2,1
-2026-12,SDKOPCOD,AI Markit,2,1,1
-2026-12,TT/Baapu/Int/30sec,ShareChat,0,4,0
-2026-12,TT/DT/Int/2min,ShareChat,4,5,2
-2026-12,TT/DT/Int/30sec,ShareChat,2,5,1
+2026-12,OppoAffinity,OPPO国际 | OPPO Global,0,3,0
+2026-12,Oppo_Affinity,OPPO国际 | OPPO Global,1,3,1
+2026-12,SDKOPCOD,AI Markit,2,2,1
+2026-12,TT/Baapu/Int/30sec,ShareChat,0,5,0
+2026-12,TT/DT/Int/2min,ShareChat,6,6,3
+2026-12,TT/DT/Int/30sec,ShareChat,3,12,2
 2026-12,TT/DelvsMum/Int/30sec,ShareChat,0,1,0
-2026-12,TT/Deva/Int/30sec,ShareChat,1,5,0
-2026-12,TT/HBBM/Int/2min,ShareChat,2,2,1
-2026-12,TT/Hisaab_Barabar/Int/30sec,ShareChat,2,4,2
-2026-12,TT/Sharechat/DT/30sec/Broad,ShareChat,1,2,1
-2026-12,TT_Meta_3VV_Sep,Facebook,27,52,18
-2026-12,TT_Meta_5VV_Oct,Facebook,6,5,3
+2026-12,TT/Deva/Int/30sec,ShareChat,1,8,0
+2026-12,TT/HBBM/Int/2min,ShareChat,2,4,1
+2026-12,TT/Hisaab_Barabar/Int/30sec,ShareChat,3,11,3
+2026-12,TT/Sharechat/DT/30sec/Broad,ShareChat,2,6,1
+2026-12,TT/Sharechat/DoubleTrouble/30sec,ShareChat,1,1,1
+2026-12,TT_Meta_3VV_Sep,Facebook,37,98,26
+2026-12,TT_Meta_5VV_Oct,Facebook,8,11,5
 2026-12,TT_Meta_7VV_Nov,Facebook,2,2,0
-2026-12,TT_Meta_FVV_Sep,Facebook,52,67,32
-2026-12,TT_Meta_Purchase_Sep,Facebook,5,5,3
-2026-12,TT_Sharechat/Moj_20s_Sep,ShareChat,1,7,0
-2026-12,TT_Sharechat/Moj_30s_Sep,ShareChat,8,18,5
-2026-12,VP_2,Influencer,14,29,12
-2026-12,VP_3,Influencer,1,3,1
-2026-12,Xiaomi,Xiaomi Global,2,0,0
+2026-12,TT_Meta_FVV_Sep,Facebook,75,100,49
+2026-12,TT_Meta_Purchase_Sep,Facebook,5,9,3
+2026-12,TT_Sharechat/Moj_20s_Sep,ShareChat,1,9,0
+2026-12,TT_Sharechat/Moj_30s_Sep,ShareChat,11,37,8
+2026-12,VP_2,Influencer,19,53,17
+2026-12,VP_3,Influencer,2,5,2
+2026-12,Xiaomi,Xiaomi Global,3,0,0
 2026-12,download tuk tuki,Google Organic Search,1,0,0
 2026-12,facebook,tuktuki,0,1,0
-2026-12,google,tuktuki,0,6,0
+2026-12,google,tuktuki,3,10,1
 2026-12,indian drama app,Google Organic Search,1,0,0
 2026-12,transsion_pai,Transsion Holdings,1,1,1
-2026-12,unknown,Organic,7,6,0
+2026-12,unknown,Organic,9,10,0
+2026-12,xiaomi_direct,Xiaomi Global,0,1,0
