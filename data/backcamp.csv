@@ -91,18 +91,15 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-06,برنامج مسلسل الهندي,Google Organic Search,6,0,0
 2026-07,Affinity_Vivo,Vivo 国际 | Vivo Global,1,5,1
 2026-07,Dushyant_Viral_Zindagi,Influencer,7,13,0
-2026-07,Expired Attributions,Facebook,144,1099,58
+2026-07,Expired Attributions,Facebook,158,1168,59
 2026-07,Facebook,Facebook,0,9,0
 2026-07,Facebook,tuktuki,11,154,6
 2026-07,Google/FVV_3VV_Sub/2809,Google Ads,1,45,1
-2026-07,Install_Campaign_Experiment,Facebook,14,63,1
 2026-07,LS - Andriod App Subscription - India - In Market_07April26,Google Ads,1,9,0
 2026-07,LS - Andriod App installation - India - In Market,Google Ads,27,1215,7
 2026-07,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,11,401,1
 2026-07,LS - Andriod App installation - India_In Market_23Feb26_LP,Google Ads,8,90,3
 2026-07,LS - Andriod Videoview - India - In Market_07April26_NP,Google Ads,20,228,6
-2026-07,LS - App installation - Broad - Andriod – First Open Event,Facebook,0,3,0
-2026-07,LS - App installation - Broad - Andriod – First Videoview Event_07April26,Facebook,0,3,0
 2026-07,LS_TukTuki_Android_UA_Campaign_Apr'26,MOLOCO,20,918,1
 2026-07,LS_TukTuki_Android_UA_Campaign_Dec'25,MOLOCO,0,1,0
 2026-07,OppoAffinity,OPPO国际 | OPPO Global,8,570,0
@@ -123,18 +120,18 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-08,Ansh_Kukreja,Influencer,0,1,0
 2026-08,Anurag_Facebook_August,Influencer,0,3,0
 2026-08,Dushyant_Viral_Zindagi,Influencer,1,7,0
-2026-08,Expired Attributions,Facebook,46,405,22
+2026-08,Expired Attributions,Facebook,63,550,23
 2026-08,Facebook,Facebook,0,6,0
 2026-08,Facebook,tuktuki,7,61,1
 2026-08,Google/FVV_3VV_Sub/2809,Google Ads,1,27,0
 2026-08,Instagram,Social Media,0,1,0
-2026-08,Install_Campaign_Experiment,Facebook,35,235,2
+2026-08,Install_Campaign_Experiment,Facebook,18,91,1
 2026-08,LS - Andriod App Subscription - India - In Market_07April26,Google Ads,0,6,0
 2026-08,LS - Andriod App installation - India - In Market,Google Ads,14,583,5
 2026-08,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,5,165,0
 2026-08,LS - Andriod App installation - India_In Market_23Feb26_LP,Google Ads,5,58,3
 2026-08,LS - Andriod Videoview - India - In Market_07April26_NP,Google Ads,9,80,2
-2026-08,LS - App installation - Broad - Andriod – First Open Event,Facebook,0,2,0
+2026-08,LS - App installation - Broad - Andriod – First Open Event,Facebook,0,1,0
 2026-08,LS_TukTuki_Android_UA_Campaign_Apr'26,MOLOCO,7,401,2
 2026-08,MayankMishra_Podcast,Influencer,0,1,0
 2026-08,OppoAffinity,OPPO国际 | OPPO Global,2,274,0
@@ -153,7 +150,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-09,Anurag_Facebook_August,Influencer,0,3,0
 2026-09,Chahat_Announcement_Poster,Influencer,1,0,0
 2026-09,Dushyant_Viral_Zindagi,Influencer,1,1,0
-2026-09,Expired Attributions,Facebook,74,229,51
+2026-09,Expired Attributions,Facebook,129,499,98
 2026-09,Facebook,Facebook,0,3,0
 2026-09,Facebook,tuktuki,4,47,3
 2026-09,Google/FVV_3VV_Sub/2809,Google Ads,0,6,0
@@ -161,15 +158,14 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-09,IG_Show,Social Media,0,1,0
 2026-09,Idiotic_Media,Influencer,0,1,0
 2026-09,Instagram,Social Media,4,1,0
-2026-09,Install_Campaign_Experiment,Facebook,105,243,80
+2026-09,Install_Campaign_Experiment,Facebook,50,106,33
 2026-09,LS - Andriod App Subscription - India - In Market_07April26,Google Ads,0,1,0
 2026-09,LS - Andriod App installation - India - In Market,Google Ads,5,295,0
 2026-09,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,2,96,0
 2026-09,LS - Andriod App installation - India_In Market_23Feb26_LP,Google Ads,1,29,0
 2026-09,LS - Andriod Videoview - India - In Market_07April26_NP,Google Ads,7,38,5
-2026-09,LS - App installation - Broad - Andriod – First Open Event,Facebook,0,88,0
-2026-09,LS - App installation - Broad - Andriod – First Subscription Event_10April26,Facebook,0,14,0
-2026-09,LS - App installation - Broad - Andriod – First Videoview Event_07April26,Facebook,0,38,0
+2026-09,LS - App installation - Broad - Andriod – First Open Event,Facebook,0,5,0
+2026-09,LS - App installation - Broad - Andriod – First Videoview Event_07April26,Facebook,0,2,0
 2026-09,LS_TukTuki_Android_UA_Campaign_Apr'26,MOLOCO,5,147,0
 2026-09,MeriShaadiKarwao_OrgIns,Social Media,1,1,1
 2026-09,OppoAffinity,OPPO国际 | OPPO Global,4,105,0
@@ -205,14 +201,14 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-10,Anurag_Facebook_August,Influencer,1,1,1
 2026-10,Auto Branding,Poster - QR,1,0,0
 2026-10,Dushyant_Viral_Zindagi,Influencer,0,1,0
-2026-10,Expired Attributions,Facebook,12,176,7
+2026-10,Expired Attributions,Facebook,55,213,44
 2026-10,Facebook,Facebook,0,2,0
 2026-10,Facebook,tuktuki,6,30,3
 2026-10,Google/FVV_3VV_Sub/2809,Google Ads,54,43,7
 2026-10,IG_Show,Social Media,1,2,0
 2026-10,IG_Shows,Social Media,1,2,0
 2026-10,Instagram,Social Media,5,3,1
-2026-10,Install_Campaign_Experiment,Facebook,117,200,83
+2026-10,Install_Campaign_Experiment,Facebook,74,163,46
 2026-10,LS - Andriod App Subscription - India - In Market_07April26,Google Ads,0,1,0
 2026-10,LS - Andriod App installation - India - In Market,Google Ads,0,132,0
 2026-10,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,4,25,1
